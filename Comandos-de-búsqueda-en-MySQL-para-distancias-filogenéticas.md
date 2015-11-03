@@ -36,31 +36,32 @@ eok (0.00),
 etw (0.00),
 eum (0.00).
 
-Shigellas
-sbc 		0.0015
-sbo 		0.0025
-sdy 		0.0026
-sfl 		0.0031
-sfv 		0.0018
-sfx		0.0014
-ssn 		0.0033
+Shigellas:
+sbc (0.0015),
+sbo (0.0025),
+sdy (0.0026),
+sfl (0.0031),
+sfv (0.0018),
+sfx (0.0014),
+ssn (0.0033).
 
+MySQL query:
 select dist_org_b, dist_value from phylo_dist where dist_org_a="eck" and dist_value like "%0.01%";
 
-Salmonellas y Citrobacter koseri ATCC BAA-895 (cko)
-cko		0.0193
-sea enterica	0.0192
-sed enterica	0.0188
-see enterica	0.0193
-seg enterica	0.0196
-seh enterica	0.0189
-sei enterica	0.0198
-set enterica	0.0191
-sew enterica	0.0199
-spq enterica	0.0195
-stm enterica	0.0188
-stt enterica	0.0198
-sty enterica	0.0199
+Salmonellas y Citrobacter koseri ATCC BAA-895 (cko):
+cko Citrobacter koseri (0.0193),
+sea enterica	(0.0192),
+sed enterica	(0.0188),
+see enterica	(0.0193),
+seg enterica	(0.0196),
+seh enterica	(0.0189),
+sei enterica	(0.0198),
+set enterica	(0.0191),
+sew enterica	(0.0199),
+spq enterica	(0.0195),
+stm enterica	(0.0188),
+stt enterica	(0.0198),
+sty enterica	(0.0199).
 
 select dist_org_b, dist_value from phylo_dist where dist_org_a="eck" and dist_value like "%0.02%";
 
