@@ -1,4 +1,8 @@
-Comparación de eck Escherichia coli 55989 (EAEC) contra otras especies:
+Existen varias tablas que relacionan la distancia filogenética en la base de datos Merinos:
+
+
+
+Comparación de **eck** Escherichia coli 55989 (EAEC) contra otras especies:
 
 MySQL query:
 select dist_org_b, dist_value from phylo_dist where dist_org_a="eck" and dist_value like "%0.00%";
@@ -63,27 +67,31 @@ stm enterica	(0.0188),
 stt enterica	(0.0198),
 sty enterica	(0.0199).
 
+MySQL query:
 select dist_org_b, dist_value from phylo_dist where dist_org_a="eck" and dist_value like "%0.02%";
 
-Salmonellas y Citrobacter rodentium ICC168 (cro)
-cro		0.0217
-sec enterica	0.0212
-sek enterica	0.0203
-ses enterica	0.0207
-spt enterica	0.0200
+Salmonellas y Citrobacter rodentium ICC168 (cro):
+cro Citrobacter rodentium (0.0217),
+sec enterica	(0.0212),
+sek enterica	(0.0203),
+ses enterica	(0.0207),
+spt enterica	(0.0200).
 
+MySQL query:
 select dist_org_b, dist_value from phylo_dist where dist_org_a="eck" and dist_value like "%0.03%";
 select dist_org_b, dist_value from phylo_dist where dist_org_a="eck" and dist_value like "%0.04%”;
 
-Cronobacter turicensis z3032 (ctu), Enterobacter y Klebsiella
-ctu		0.0381
-enc enterobacter0.0327
-esa enterobacter0.0381
-esc enterobacter0.0303
-ent enterobacter0.0453
-kpe klebsiella	0.0346
-kpn klebsiella	0.0315
-kpu klebsiella	0.0312
-kva klebsiella	0.0336
+Cronobacter turicensis z3032 (ctu), Enterobacter y Klebsiella:
+ctu Cronobacter turicensis (0.0381),
+enc enterobacter (0.0327),
+esa enterobacter (0.0381),
+esc enterobacter (0.0303),
+ent enterobacter (0.0453),
+kpe klebsiella	(0.0346),
+kpn klebsiella	(0.0315),
+kpu klebsiella	(0.0312),
+kva klebsiella	(0.0336).
 
 Escherichias, Shigellas, Salmonellas, Citrobacter, Cronobacter, Enterobacter y Klebsiella. Tienen una distancia filogenética menor a 0.05
+
+
