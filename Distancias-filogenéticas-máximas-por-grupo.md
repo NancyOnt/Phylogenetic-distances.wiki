@@ -101,6 +101,7 @@ spt enterica	(0.0200).
 
 MySQL query:
 select dist_org_b, dist_value from phylo_dist where dist_org_a="eck" and dist_value like "%0.03%";
+
 select dist_org_b, dist_value from phylo_dist where dist_org_a="eck" and dist_value like "%0.04%”;
 
 Cronobacter turicensis z3032 (ctu), Enterobacter y Klebsiella:
