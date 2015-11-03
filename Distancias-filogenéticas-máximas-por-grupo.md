@@ -6,7 +6,9 @@ Las distancias filogenéticas pueden integrar grupos de organismos de una misma 
 
 Podemos especular (debe de ser confirmado) que los organismos en grupos monofileticos presentaran una firma igual o muy similar en cada uno de sus riboswitches y que la organización de los genes a los que esté asociado también debe ser la misma o con pocas diferencias.
 
-Sin embargo, las distancias filogenéticas que integran grupos monofiléticos son diferentes en cada filo mayor (Firmicutes, Proteobacterias, Actinobacterias, cyanobacterias . . .), por lo que se debe de asignar el máximo de distancia filogenética teniendo en consideración las diferencias. 'filo_dist' (evaluación de distancia filogenética asignado en la base de datos de Merinos) se puede utilizar para integrar o separar a los organismos en grupos monofilético.
+Sin embargo, las distancias filogenéticas que integran grupos monofiléticos son diferentes en cada filo mayor (Firmicutes, Proteobacterias, Actinobacterias, cyanobacterias . . .), por lo que se debe de asignar el máximo de distancia filogenética que integra a un grupo monofilogenético de forma independiente.
+ 
+'filo_dist' (evaluación de distancia filogenética asignado en la base de datos de Merinos) se puede utilizar para integrar o separar a los organismos en grupos monofilético.
 
 Ejemplos:
 
