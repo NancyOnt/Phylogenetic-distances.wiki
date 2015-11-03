@@ -1,6 +1,6 @@
 ####Distancias Filogenéticas y grupos de organismos monofiléticos
 
-"Las distancias filogenéticas máximas deben de ser asignadas en cada grupo filogenético."
+"No existe un máximo único que integre a los organismos en grupos monofiléticos. Por tanto, las distancias filogenéticas que integran grupos monofiléticos deben de ser asignadas para cada grupo."
 
 Las distancias filogenéticas pueden integrar grupos de organismos de una misma especie o de especies cercanas (organismos que tengan 'considerablemente' poca variación con especies hermanas, en particular que tengan poca o ninguna variación en los elementos de regulación del riboswitch -confirmar que no hay variación en el riboswitch-) estos grupos se pueden reconocer como **grupos monofiléticos**
 
