@@ -24,8 +24,14 @@ mysql> select dist_org_a, dist_org_b, dist_value from phylo_dist_ori where dist_
 
 | eco        | bli        |     0.2812 |
 
-*NOTA: No se a que hacen referencia los valores de phylo_dist_ori y cual es la diferencia con phylo_dist. (esta tabla es información nueva, no descrita en la WEB)
+* NOTAS:
+No se porque phylo_dist y phylo_dist_compuesta me da valores diferentes.
+No se a que hacen referencia los valores de phylo_dist_ori y cual es la diferencia con phylo_dist. (esta tabla es información nueva, no descrita en la web)
 
+_______________________________________________________________________________________________
 
+**Para guardar la información en un archivo**
+
+MYSQL$ mysql -u ont -p -A last -e "select dist_org_a, filo_a, dist_org_b, filo_b, dist_value from phylo_dist_compuesta where dist_org_a='eco';" > Filo_dist_org_eco
 
 
